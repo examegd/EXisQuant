@@ -1,4 +1,4 @@
-# exiq
+# EXisQuant (By examegd)
 
 Local LLM inference engine for Q4-quantized models on CPU (AVX2) and NVIDIA GPU (CUDA), written in Rust. Includes ExCache, a paged KV cache that keeps cold pages in host RAM and pulls them back on demand so context can exceed VRAM.
 
@@ -67,7 +67,10 @@ Convert a Hugging Face model:
 pip install torch safetensors numpy huggingface_hub
 python tools/quantize.py Qwen/Qwen2.5-7B-Instruct qwen2.5-7b.exiq
 ```
-
+(you can also try my test model, KiraAI-3B; to do so, insert:)
+```bash
+examegd/KiraAi-3B
+```
 Run the CLI chat with ExCache:
 
 ```bash
