@@ -53,7 +53,7 @@ In an interactive `exiq-chat` session (7B, ExCache, 61,752 tokens total: 74 page
 Requirements: Rust stable (2021 edition). For CUDA: CUDA Toolkit (`nvcc`) and MSVC (`cl.exe`) on Windows. Default target is `sm_75+`; override with `EXIQ_CUDA_ARCH` (for example `"86"` or `"75,80,86,89,120"`).
 
 ```bash
-git clone https://github.com/examegd/exiq
+git clone https://github.com/examegd/EXisQuant
 cd exiq
 cargo build --release -p exiq                   # CPU only
 cargo build --release -p exiq --features cuda   # CPU + CUDA
