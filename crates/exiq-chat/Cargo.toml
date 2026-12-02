@@ -1,0 +1,14 @@
+[package]
+name = "exiq-chat"
+description = "Console chat on top of the exiq library (battle test)"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[features]
+default = []
+cuda = ["exiq/cuda"]
+
+[dependencies]
+exiq = { path = "../exiq", version = "0.1.0" }
+ctrlc = "3"

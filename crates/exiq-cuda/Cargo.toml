@@ -1,0 +1,11 @@
+[package]
+name = "exiq-cuda"
+description = "CUDA kernels and FFI for the EXIQ inference engine (requires nvcc)"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+links = "exiq_kernels"
+include = ["src/**", "kernels/**", "build.rs", "Cargo.toml"]
+
+[dependencies]
+half = "2"

@@ -1,0 +1,22 @@
+[package]
+name = "exiq"
+description = "Standalone inference engine for EXIQ (Q4 block-32) quantized LLMs: CPU (AVX2) and CUDA"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[features]
+default = []
+
+cuda = ["dep:exiq-cuda"]
+
+[dependencies]
+exiq-format = { path = "../exiq-format", version = "0.1.0" }
+exiq-cuda = { path = "../exiq-cuda", version = "0.1.0", optional = true }
+half = "2"
+memmap2 = "0.9"
+rayon = "1"
+
+tokenizers = "0.21"
+log = "0.4"
+thiserror = "1"

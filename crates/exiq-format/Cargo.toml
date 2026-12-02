@@ -1,0 +1,8 @@
+[package]
+name = "exiq-format"
+description = "Parser for the EXIQ quantized-model container format (std only)"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]

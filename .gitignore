@@ -1,0 +1,10 @@
+/target/
+**/*.rs.bk
+*.exiq
+*.safetensors
+*.bin
+*.gguf
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
